@@ -1,0 +1,12 @@
+body{
+    background-color: Hotpink;
+}
+
+#div{
+    height: 50px;
+    width: 50px;
+    color:aqua;
+    margin-top: 50%;
+    margin-left: 25%;
+
+}
