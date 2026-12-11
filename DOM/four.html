@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color: black; color: aqua;">
+    <ul class="language">
+        <li>JavaScript</li>
+    </ul>
+</body>
+<script>
+    function addLanguage(langName)
+    {
+        const li = document.createElement("li")
+        li.innerHTML = langName
+        const ul = document.querySelector(".language")
+        ul.appendChild(li)
+    }
+    addLanguage("java")
+    addLanguage("python")
+    addLanguage("c++")
+
+    function addOptiLanguage(langName)
+    {
+        const li = document.createElement("li");
+        li.appendChild(document.createTextNode(langName));
+        document.querySelector(".language").appendChild(li);
+    }
+    addOptiLanguage("TypeScript")
+
+    // Edit Element
+    const secondElement = document.querySelector("li:nth-child(2)")
+    const newLi = document.createElement("li")
+    newLi.appendChild(document.createTextNode("C#"))
+    secondElement.replaceWith(newLi)
+
+    const firstElement = document.querySelector("li:nth-child(1)");
+    const nwLi = document.createElement("li");
+    nwLi.appendChild(document.createTextNode("React.js"))
+    firstElement.replaceWith(nwLi)
+
+    //Remove child
+    const lastChild = document.querySelector("li:last-child");
+    lastChild.remove()
+
+</script>
+</html>

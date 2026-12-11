@@ -1,4 +1,4 @@
-const now = new Date();
+/*const now = new Date();
 console.log(now);
 console.log(now.toString());
 console.log(now.toLocaleString());
@@ -13,3 +13,16 @@ console.log(abc.toString());
 //Time in MiliSeconds.......
 const a = Date.now();
 console.log(a);
+
+*/
+
+const d = new Date();
+console.log(d);
+console.log(d.toString())
+console.log(d.toDateString())
+console.log(d.toISOString())
+console.log(d.toJSON())
+console.log(d.toLocaleDateString())
+console.log(d.toLocaleString())
+console.log(d.toLocaleTimeString())
+
